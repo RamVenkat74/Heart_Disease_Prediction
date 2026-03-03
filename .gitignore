@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+env/
+
+# Data & Models (Optional: only if they are very large >100MB)
+# models/*.pkl
